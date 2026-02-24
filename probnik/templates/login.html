@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Вход в магазин</title>
+</head>
+<body>
+    <h1>Обувной магазин</h1>
+    <h2>Вход в личный кабинет</h2>
+
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Войти</button>
+    </form>
+
+        <p>Нет аккаунта? Зарегистрируйтесь</p>
+</body>
+</html>
